@@ -57,4 +57,4 @@ For Install must write commands
 `g++ hackx.cpp`
 `./a.out`
 ```Warning:You must app in put original page or write Command (mv [NAME FILE] to ~/)
-Attantion:You must access to root , with command (su) and write your password```
+Attantion:You must access to root , with command (su) and write your password
